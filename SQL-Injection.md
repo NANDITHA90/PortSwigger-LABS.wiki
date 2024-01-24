@@ -115,7 +115,7 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3ddc3b59-ab91-46e9-8500-99b2f3dcf3e9)
 
-  - Logged in successfully as an Administrator : 
+  - Logged in successfully as an `administrator` : 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a1598708-eac3-465d-86d6-a4cedd7e0dd6)
 
 
