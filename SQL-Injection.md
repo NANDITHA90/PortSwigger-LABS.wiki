@@ -164,6 +164,13 @@
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/970f6d1d-bed4-413e-bb59-85697a1049d6)
 
 
+  - Logging in as `carol` with their Credentials provided
+    - Successfully as Carol
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f7164132-1f7c-4bbd-b8cc-172c9f09798f)
+
+
+
 # LAB - 7 
 ## SQL injection UNION attack, determining the number of columns returned by the query
 
