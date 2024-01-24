@@ -171,6 +171,8 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f7164132-1f7c-4bbd-b8cc-172c9f09798f)
 
+***
+
 
 
 # LAB - 7 
@@ -200,3 +202,5 @@
   - `category=Pets+union+select+null,null,null--`
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1e8ec85a-3832-4355-bc21-1600d33840a9)
+
+***
