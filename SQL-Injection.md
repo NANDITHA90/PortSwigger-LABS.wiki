@@ -1,7 +1,7 @@
 # LAB - 1  
 ## SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
 
-  - To solve the lab, perform an **SQL injection attack** that causes the application to display one or more unreleased products.
+  - To solve the lab, performing an **SQL injection attack** that causes the application to display one or more unreleased products.
 
 **(a)** Tech Gifts Page :
 
@@ -19,7 +19,7 @@
 # LAB - 2 
 ## SQL injection vulnerability allowing login bypass
 
-  - To solve the lab, perform an **SQL injection attack** that logs in to the application as the `administrator` user.
+  - To solve the lab, performing an **SQL injection attack** that logs in to the application as the `administrator` user.
 
 **(a)** Log-IN :
   - UserName : `administrator`
@@ -36,13 +36,40 @@
 # LAB - 3 
 ## SQL injection attack, querying the database type and version on Oracle
 
+- Using a UNION attack to retrieve the results from an injected query.
+
+- To solve the lab, displaying the database version string.
+
+**(a)** First we check the number of columns by injecting null values with dual for oracle database.
+
+  - `category=Tech Gifts'+union+select+null,null+from+dual--`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/39338334-ffb9-4a5b-923c-10bfdcec7587)
+
+**(b)** Then we give `SELECT * FROM v$version` to retreive the Oracle database info
+
+  - `category=Tech Gifts'+union+select+null,banner+from+v$version--`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1e9ec5f6-333c-410b-a1c6-56f2139b1b43)
+
+- Trying for Another Category
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/494d7050-eec0-4d58-945c-002f270f78af)
+
+
+
+# LAB - 7 
+## SQL injection UNION attack, determining the number of columns returned by the query
+
+- About
+
   - This lab contains a [SQL injection](https://portswigger.net/web-security/sql-injection) vulnerability in the product category filter. 
-  - You can use a UNION attack to retrieve the results from an injected query.
-  - To solve the lab, display the database version string.
+  - Using a UNION attack to retrieve the results from an injected query.
+  - To solve the lab, displaying the database version string.
 
-- The first step of such an attack is to determine the number of columns that are being returned by the query. You will then use this technique in subsequent labs to construct the full attack.
+- The first step of such an attack is to determine the number of columns that are being returned by the query. 
 
-- To solve the lab, determine the number of columns returned by the query by performing a SQL injection UNION attack that returns an additional row containing null values.
+- To solve the lab, We are determining the number of columns returned by the query by performing a SQL injection UNION attack that returns an additional row containing null values.
 
 **(a)** Category - PETS :
 
