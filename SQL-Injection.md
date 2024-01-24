@@ -164,8 +164,10 @@
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/970f6d1d-bed4-413e-bb59-85697a1049d6)
 
 
-  - Logging in as `carol` with their Credentials provided
-    - Successfully as Carol
+  - Logging in as `carlos` with their Credentials provided
+    - Successfully logged-in as carlos.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ffadde63-11be-4919-b3bd-58980f899e0e)
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f7164132-1f7c-4bbd-b8cc-172c9f09798f)
 
