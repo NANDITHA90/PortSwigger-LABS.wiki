@@ -328,7 +328,8 @@
 
   - `category=Pets'+union+select+null,null,'a'--`
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0f4e6356-4c2f-4ab0-97b8-065828127d8f)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/69294cde-a4aa-49bb-801c-19fa92e16a9c)
+
 
 **(c)** Then we give username and password as concatenated string
 
