@@ -189,9 +189,9 @@
 
 - To solve the lab, We are determining the number of columns returned by the query by performing a SQL injection UNION attack that returns an additional row containing null values.
 
-**(a)** Category - PETS :
+**(a)** Category - LIFESTYLE :
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/85dbabec-a84c-418b-9315-f6aa2a9baaa0)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/dda20d6b-ddd0-4e7d-aa93-d18422e890e8)
 
 **(b)** Using one and two null values will gives us Internal Server Error due to non-matching of null values with number of columns.
   - `category='Lifestyle'+union+select+null,null,.....<No of null occurences> --`
