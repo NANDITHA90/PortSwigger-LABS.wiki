@@ -346,3 +346,17 @@
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b1174e7c-eb18-4a41-a18e-da65794037e4)
 
 ***
+
+
+# LAB - 11
+## Blind SQL injection with conditional responses
+
+- About
+ 
+  - The application uses a tracking cookie for analytics, and performs a SQL query containing the value of the submitted cookie.
+  - The results of the SQL query are not returned, and no error messages are displayed. But the application includes a "Welcome back" message in the page if the query returns any rows.
+  - The database contains a different table called users, with columns called username and password. 
+  - We need to exploit the blind SQL injection vulnerability to find out the password of the administrator user.
+  - To solve the lab, logging in as the administrator user.
+
+
