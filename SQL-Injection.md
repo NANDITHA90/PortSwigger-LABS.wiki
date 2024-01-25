@@ -251,3 +251,54 @@
 ***
 
 
+# LAB - 9 
+## SQL injection UNION attack, retrieving data from other tables
+
+- About 
+  - The results from the query are returned in the application's response, so are using a UNION attack to retrieve data from other tables. 
+
+  - The database contains a different table called users, with columns called username and password.
+
+  - To solve the lab, we are performing a SQL injection UNION attack that retrieves all usernames and passwords, and use the information to log in as the administrator user.
+
+**(a)** First we determine 2 number of columns by running null values and `a` for confirming that it contains 2 string values.
+
+  - `category=Pets'+union+select+'a','a'--`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/7aa04270-c781-4e30-b655-5addf082b85c)
+
+**(b)** Then we give the username and password from users table
+
+  - `category=Pets'+union+select+username,password+from+users--`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b03565e7-327f-4060-b9b4-057953a76a60)
+
+**(c)**  Retrieving the user credentials.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/03543797-54d4-4dc9-9677-e48738da57fa)
+
+**(d)** Logging in with the Credentials
+
+- As Administrator 
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/56872b3a-a24a-46b4-acc4-e87e45304946)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/7e5b3e7e-6cbb-42d6-b094-3dbfe28eb0d8)
+
+- As Wiener
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c96b65d4-5011-48dd-a0dc-79c7eeade0d2)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/fc688361-b628-4f8b-85c0-2e779229545b)
+
+- As Carlos
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b8835ad0-efef-48ee-8bbb-dce1eb46fab1)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/2dd80e4d-d1cb-4fee-b527-51a2bb350d9f)
+
+
+> Just a Check :
+>
+>  - Trying with invalid Credentials.
+>    - Invalid User Credentials doesn't log in.
+>
+> ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d92c7e15-3369-4e35-8393-a3a4a1364938)
+
