@@ -3,15 +3,16 @@
 
   - To solve the lab, performing an **SQL injection attack** that causes the application to display one or more unreleased products.
 
-**(a)** Tech Gifts Page :
+**(a)** Clothing, shoes and accessories Page :
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ac4bde7f-6754-41c9-8702-db68b2fd7a66)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/db0d520d-c9b3-4ffc-9ec9-7e324f4a54c4)
 
 **(b)** Add to the URL : 
 
   - `+OR+1=1--` 
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/576adc13-7138-4f98-86e7-ed833ac07a8b)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/85da8500-1cfc-4dff-8355-881aaa62354e)
+
 
 ***
 
