@@ -110,7 +110,7 @@
 ***
 
 
-# LAB - 3
+# LAB - 4
 
 ## DOM XSS in innerHTML sink using source location.search
 
@@ -133,7 +133,7 @@
 ***
 
 
-# LAB - 4
+# LAB - 5
 
 ## DOM XSS in jQuery anchor href attribute sink using location.search source
 
