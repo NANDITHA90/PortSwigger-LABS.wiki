@@ -72,6 +72,26 @@
 
 - Burp Suite Proxy to Repeater
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/220a6bc8-d534-4668-a0c7-4457b2ddd5a3)
+
+- Modify : `email=||whoami>/var/www/images/output.txt||`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6d02a75f-71a0-4517-a5a7-b3e0592d6985)
+
+- At Proxy
+
+  - Intercept again for the Main Page
+
+  - Send it to the Repeater
+
+  - Modify the FileName : `filename=output.txt`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/70f536f4-0855-4be1-b14e-03e5201ad6a1)
+
+> SOLVED
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5a6fcc05-afea-4f6e-ab99-bf95ec94e499)
+
 
 
 
