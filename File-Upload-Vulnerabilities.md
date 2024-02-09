@@ -170,24 +170,118 @@
 > SOLVED
 
 
+***
 
+# LAB - 3
 
+## Web shell upload via path traversal
 
+- About
 
+  - This lab contains a vulnerable image upload function. 
+  - The server is configured to prevent execution of user-supplied files, but this restriction can be bypassed by exploiting a secondary vulnerability.
+  - To solve the lab, upload a basic PHP web shell and use it to exfiltrate the contents of the file `/home/carlos/secret`.
+  - Submit this secret using the button provided in the lab banner.
+  - You can log in to your own account using the following credentials: `wiener : peter`
 
+**(a)** Login 
 
+  - `wiener : peter`
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d25bd706-6250-44da-a0de-726a29498d40)
 
+- After Logging-IN
 
+  - **Intercept** it
 
+  - **Upload** the Picture
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/fb94111d-43dc-4f1d-b423-735324827c74)
 
+- After **Uploading**, you'll get a page.
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/80277d35-6775-4bf8-9b93-10338f2772c8)
 
+- Now, Click **Back to My Account**
 
+  - You can observe that the Pic is **Updated**
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/443d0474-72ab-48a2-8bfe-85e812648f10)
 
+**(b)** GET
 
+- In Burp, go to `Proxy > HTTP history` and notice that your image was fetched using a GET request to `/files/avatars/<YOUR-IMAGE>`.
+- Send this request to Burp Repeater.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/88e9771e-b0bb-4f61-bb78-f749539ce86a)
+
+**(c)** POST
+
+- On `POST`, create a file called `myexploit.php`, containing a script for fetching the contents of Carlos's secret.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/44ea892f-b01e-43dd-830e-5e6da796e419)
+
+> Upload this script as your avatar. Notice that the website doesn't seem to prevent you from uploading PHP files.
+
+- In Burp Repeater, go to the tab containing the `GET /files/avatars/<YOUR-IMAGE>` request. 
+- In the path, replace the name of your image file with `myexploit.php` and send the request. 
+
+> Observe that instead of executing the script and returning the output, the server has just returned the contents of the PHP file as plain text.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e67f841e-9d00-409c-b447-a891b01164cf)
+
+- In Burp's proxy history, find the `POST /my-account/avatar` request that was used to submit the file upload and send it to Burp Repeater.
+
+**(d)** POST Disposition
+
+- In Burp Repeater, go to the tab containing the `POST /my-account/avatar` request
+- Find the part of the request body that relates to your PHP file. 
+- In the `Content-Disposition header`, change the filename to include a directory traversal sequence
+
+  - `Content-Disposition: form-data; name="avatar"; filename="../myexploit.php"`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/64dccd61-df9c-40b7-a8cc-faf193e0633b)
+
+> Send the request. 
+
+> Notice that the response says the file `avatars/myexploit.php` has been uploaded. 
+
+> This suggests that the server is stripping the directory traversal sequence from the file name.
+
+**(e)** Obfuscate 
+
+- Obfuscate the directory traversal sequence by URL encoding the forward slash (/) character, resulting in : `filename="..%2fexploit.php"`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0154d5bb-1054-4959-b7cb-83f324724dfe)
+
+> This indicates that the **file name** is being **URL decoded by the server**.
+
+- Now, go back to the Browser
+  - Add : `/files/myexploit.php?cmd=ls`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f8035a4d-9cbb-4c7a-a5b7-db73ee3588fd)
+
+- Again
+  - Add : `/files/myexploit.php?cmd=whoami`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a4929bd6-ec87-43a7-a664-4df87b011484)
+
+- Go back to the Burp Suite Proxy History
+
+  - Select the Request Containing `whoami`
+  - Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f16eff66-c1e2-4eed-94ec-d7027cf6f12f)
+ 
+- Click : SEND
+
+> **Carlos's Secret** : `rggsq4lH6CgJUBWBDVCPcUwlhuBQOTeb`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/35dfa4b9-0e43-429f-9da2-8f5f89130dc7)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/979e6e3f-6bcb-450e-84ef-1f2c032e7360)
+
+> SOLVED
 
 
 
