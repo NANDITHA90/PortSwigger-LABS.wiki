@@ -284,6 +284,194 @@
 > SOLVED
 
 
+***
+
+# LAB - 4
+
+## Web shell upload via extension blacklist bypass
+
+- About
+
+  - This lab contains a vulnerable image upload function. 
+  - Certain file extensions are blacklisted, but this defense can be bypassed due to a fundamental flaw in the configuration of this blacklist.
+  - To solve the lab, upload a basic PHP web shell, then use it to exfiltrate the contents of the file `/home/carlos/secret`. 
+  - Submit this secret using the button provided in the lab banner.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Login 
+
+  - `wiener : peter`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d25bd706-6250-44da-a0de-726a29498d40)
+
+- After Logging-IN
+
+  - **Intercept** it
+
+  - **Upload** the Picture
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/fb94111d-43dc-4f1d-b423-735324827c74)
+
+- After **Uploading**, you'll get a page.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/80277d35-6775-4bf8-9b93-10338f2772c8)
+
+- Now, Click **Back to My Account**
+
+  - You can observe that the Pic is **Updated**
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/443d0474-72ab-48a2-8bfe-85e812648f10)
+
+**(b)** GET
+
+- Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a57c7da5-bbab-45b9-b990-ea6146f0602c)
+
+**(c)** POST
+
+- Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e2976e75-85a9-4257-8f10-6ea48f35a376)
+
+**(d)** Adding PHP
+ 
+- Add : `<?php echo file_get_contents('/home/carlos/secret'); ?>` to the POST
+
+- Change FileName - `myexploit.php`
+
+![Screenshot (650)](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/9ed97a19-a495-465f-82a0-2af40190fb38)
+
+> Attempt to upload this script as your avatar. 
+
+> The response indicates that you are not allowed to upload files with a `.php` extension.
+
+**(e)** Modify 
+
+- Change the value of the `filename` parameter to `.htaccess`.
+- Change the value of the `Content-Type` header to **text/plain**.
+- Replace PHP : `AddType application/x-httpd-php .myexploit`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/21fc245a-eaf1-4243-bd0e-8713a4d6c9fc)
+
+> **Successfully Uploaded**
+
+**(f)** Go Back
+
+- Click on the **BACK ARROW**
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3a5fb4e8-ee12-4493-854a-235e71f76c77)
+
+- Now Change the Filename : `myexploit.myexploit`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a0b07d75-0741-4b8f-a539-a28f3ebda5be)
+
+> Now, it's been **Uploaded Successfully**
+
+**(g)** Go to GET
+
+- Change : `myexploit.myexploit`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1bb0ba62-b0b4-4002-81a2-0933c2470323)
+
+- Carlos's Secret Code : `kr9Pvbeol2TCnOe8trs9D3t3tBAU9Wnt`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d520c86d-87db-42b5-97b3-52a99655eadc)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/311659b1-b415-4e6e-ae0e-f2bfa145e283)
+
+> SOLVED
+
+
+***
+
+# LAB - 5
+
+## Web shell upload via extension blacklist bypass
+
+- About
+
+  - This lab contains a vulnerable image upload function. 
+  - Certain file extensions are blacklisted, but this defense can be bypassed using a classic obfuscation technique.
+  - To solve the lab, upload a basic PHP web shell, then use it to exfiltrate the contents of the file `/home/carlos/secret`. 
+  - Submit this secret using the button provided in the lab banner.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Login 
+
+  - `wiener : peter`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d25bd706-6250-44da-a0de-726a29498d40)
+
+- After Logging-IN
+
+  - **Intercept** it
+
+  - **Upload** the Picture
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/fb94111d-43dc-4f1d-b423-735324827c74)
+
+- After **Uploading**, you'll get a page.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/80277d35-6775-4bf8-9b93-10338f2772c8)
+
+- Now, Click **Back to My Account**
+
+  - You can observe that the Pic is **Updated**
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/443d0474-72ab-48a2-8bfe-85e812648f10)
+
+**(b)** GET
+
+- Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/01c1e5f8-0ece-439b-ae9e-b573dc73a3f9)
+
+**(c)** POST
+
+- Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f518cf4a-4311-4d64-b1e8-889700c09d99)
+
+**(d)** Modify
+
+- Change Filename : `myexploit.php`
+
+- Add PHP : `<?php echo file_get_contents('/home/carlos/secret'); ?>`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3478b15f-0e62-4b2d-80fd-a47ca9fddb59)
+
+> Attempt to upload this script as your avatar. 
+
+> The response indicates that you are only allowed to upload JPG and PNG files.
+
+- Modify **Content-Disposition** : `filename="myexploit.php%00.jpg"`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0ce52287-a302-4c97-a238-700732c6c90b)
+
+> **Uploaded Successfully**
+
+**(e)** Go to GET
+
+- Modify : `myexploit.php`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/4dc131b4-9f6a-46ae-9b21-53de6c713b83)
+
+- Send
+- Carlos's Secret Code : `KocXh3VJU0IEsoodLD0IOXc5Zz7AVCk5`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/555e810c-384f-4222-a74b-4d4b760c99cf)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0f58540d-fd63-404f-82a0-89b95c755716)
+
+> SOLVED
+
+
+
+
+
+
+
 
 
 
