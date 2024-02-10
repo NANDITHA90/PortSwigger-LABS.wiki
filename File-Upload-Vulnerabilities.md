@@ -469,7 +469,7 @@
 
 ***
 
-# LAB - 5
+# LAB - 6
 
 ## Remote code execution via polyglot web shell upload
 
