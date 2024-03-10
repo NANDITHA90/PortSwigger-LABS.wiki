@@ -59,7 +59,7 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/8ef0199f-a3f6-4069-a4a5-93d528fdce13)
 
-- Go to Page > Righ-Click > Select : `View Page Source` 
+- Go to `Page` > `Righ-Click` > Select : `View Page Source` 
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/51b5b426-0337-4a29-add4-9889360c6921)
 
