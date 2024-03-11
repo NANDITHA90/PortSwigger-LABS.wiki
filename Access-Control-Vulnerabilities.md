@@ -138,12 +138,159 @@
 
 ***
 
+# LAB - 4
+
+## User role can be modified in user profile
+
+- About
+
+  - This lab has an admin panel at `/admin`. 
+  - It's only accessible to **logged-in users** with a `roleid` of `2`.
+  - Solve the lab by accessing the **admin panel** and using it to **delete** the **user** `carlos`.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3540a99d-c7fd-45f4-a4c7-676bb8adda81)
+
+- Open My Account
+- Give the Credentials
+- After Logging-IN, Type the Updated E-mail
+- Update the Email 
+- While Updating, Use Burp Suite to capture the E-mail.
+
+**(b)** Burp Suite
+
+> Capture it in **Proxy** 
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3a92f485-39e7-47c1-8500-376cd4cf7f21)
+
+> Send it to the **REPEATER**
+
+> After Clicking on Send from the **Request**, we can observe the `ROLEID : 1` in the **Response** Side
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ddfd5853-7433-4de3-9579-f96d80a073be)
+
+- Now Convert it to `2`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ad35530a-99cd-4667-953f-8e6135c59654)
+
+- Now you can Access the Admin Panel (As it's Logged-IN)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5c3a32a2-636e-42f9-a1ab-cd634b8b4e46)
+
+- Now, Delete the User : `Carlos`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e2fc7378-2af2-4e2a-b37e-a5e33b0d5e0d)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/21a32c30-6256-4522-983b-cd11b6240fdd)
+
+> SOLVED
 
 
+***
+
+# LAB - 5
+
+## User ID controlled by request parameter
+
+- About
+
+  - This lab has a **horizontal privilege escalation vulnerability** on the user account page.
+  - To solve the lab, obtain the **API key** for the **user** `carlos` and submit it as the solution.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+> Wiener Account Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/97c4885c-49cc-4687-b20e-bef87230e033)
+
+- Go to Burp Suite
+- Capture the **ID in Proxy**
+- Send to **Repeater**
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/262b1d73-3db9-43a4-bf29-7b7d32a415ea)
+
+- When the **Request** is **SENT**, we can observe the **API KEY** in the **Response**
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/463e1864-f262-47fc-8fc8-ba4f58a14342)
+
+- Change the Users' ID to `Carlos`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ae9ee8cb-34bc-4c24-a071-5fb57ab8633b)
+
+> Now, we got the API KEY for Carlos also
+
+- Submit the API KEY
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a9f34b78-49be-4c3e-873d-6cc88ea3b61c)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/49971e18-6eb6-4f70-89ea-bf192a3dab5c)
+
+> SOLVED
 
 
+***
+
+# LAB - 6
+
+## User ID controlled by request parameter, with unpredictable user IDs
+
+- About
+
+  - This lab has a **horizontal privilege escalation vulnerability** on the user account page, but identifies **users with GUIDs**.
+  - To solve the lab, find the **GUID** for `carlos`, then submit his `API key` as the solution.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0b2c9577-fe82-4811-bf5e-5b7362e59c1c)
+
+- Find a blog post by `carlos`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/41e5ac89-a2d5-4025-a1ca-eec61ad279f8)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a4ecced0-f09b-4345-befa-c1e8b5da3733)
+
+- When you click on CARLOS, you'll get an USERID
+
+> **userId**=`64207431-ec63-44cb-ab1a-32cbe44448de`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b80cfa2b-a91a-4fbb-a3d6-8104f561b6ec)
+
+- Logging-IN with given Credentials
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/472eeaba-c1a7-42cb-964a-d52aebacd7fc)
+
+- Send this to REPEATER
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a36e8906-87f1-4bb3-b0d0-50864a06613b)
+
+- Convert it to other ID
+
+  - **userId**=`64207431-ec63-44cb-ab1a-32cbe44448de`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/06884c9f-793e-4823-84f1-ee400c8c716c)
+
+> We get the API KEY of Carlos
+
+- Copy it and Submit it
+
+  - `n2itHDef01LH03U02oLWtRpbBpnZiiyl`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/42e8702f-6cbf-4975-b0ab-4f406915ba51)
+
+> SOVED
 
 
+***
 
 
 
