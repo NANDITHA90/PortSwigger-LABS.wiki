@@ -292,6 +292,99 @@
 
 ***
 
+# LAB - 7
+
+## User ID Controlled by Request Parameter with Data Leakage in Redirect
+
+- About
+
+  - This lab contains an **access control vulnerability** where sensitive information is leaked in the body of a redirect response.
+  - To solve the lab, obtain the API key for the user `carlos` and submit it as the solution.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d21a7ef8-586b-49db-be3b-22965f965be4)
+
+**(b)** Burp Suite
+
+- Logging-IN using Credentials
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/708c6b0d-1c8e-42a3-aef5-1bec29bcb42e)
+
+- Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a3b62735-7cbf-435d-877b-ec08b72b1ebd)
+
+- Changing the ID parameter to `carlos`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/eaa59e34-5cb1-439f-9473-9a377dcc2a82)
+
+- Submit the API KEY
+
+  - `OLOH3b4r1FeUAsCYTxCX2fxXmzWzpVC6`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/366f3c64-ea4e-4b23-bd56-24df4eab0466)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5f47446d-6bbd-4c97-a95e-8fc58538bfbc)
+
+> SOLVED
+
+
+***
+
+# LAB - 8
+
+## User ID Controlled by Request Parameter with Password Disclosure
+
+- About
+
+  - This lab has user account page that contains the current user's existing password, prefilled in a masked input.
+  - To solve the lab, retrieve the administrator's password, then use it to **delete** the user `carlos`.
+  - You can log in to your own account using the following credentials: `wiener : peter`
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1ea6407a-34d5-4562-8e96-756822a6b289)
+
+**(b)** Burp Suite
+
+- Logging-IN using Credentials
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d7b77033-4584-422d-b34e-e0bacb5646c8)
+
+- Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6621d278-baf3-4371-a80d-2372b7418d76)
+
+- Change ID Parameter to `Administator`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/486aa59f-82f1-4d3f-ab49-2138b61b240f)
+
+> Here, We can observe that Administrators'' Password is mentioned : `zpmyzfwtz5zct0cdtote`
+
+> Now, Log into Administrator User with the Password
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bea0de35-e90e-40a5-8da2-e81c15c9fab8)
+
+- Now, Go to Admin Panel 
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b65a31c7-3cb6-4413-b2ef-5d0d42681fe1)
+
+- Delete User : `Carlos`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/08b4d2f1-d246-4ebe-9e54-7d2036de63da)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/51f9ff22-a342-4055-8828-774b3d684578)
+
+> SOLVED
+
+
+***
 
 
 
