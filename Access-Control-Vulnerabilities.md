@@ -386,55 +386,109 @@
 
 ***
 
+# LAB - 9
 
+## Insecure Direct Object References
 
+- About
 
+  - This lab stores user chat logs directly on the server's file system, and retrieves them using static URLs.
+  - Solve the lab by finding the password for the user `carlos`, and logging into their account.
 
+**(a)** Open the Lab Experiment 
 
+  - Page
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/80b4995f-7d31-49e3-b18b-a36b26ae720d)
 
+> Open `LIVE CHAT`
 
+- In **Live Chat** Page : 
+ 
+  -  Enter your **Message** 
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/118f82b0-5cfd-4972-a32e-b3f8cfed0123)
 
+  - Then, Click on **View Transcript**
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/80bd66b1-17f3-4f14-892b-dc285e715ca6)
 
+- While using Burp Suite
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/00d03726-c290-4b9f-a337-096f7aa9d8b6)
 
+- Now change the `5.txt` to `1.txt`
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/93145e7f-1879-4172-bdb0-0b1ab209db25)
 
+> Now, you got the **PASSWORD** : `17uwftb9facl3xsuzfo8`
 
+> Log IN with the Password
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/003cbe4d-33eb-49a3-aa4a-3810770385c6)
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bde4b131-2797-43db-b516-682c60f3d467)
 
+> SOLVED
 
 
+***
 
+# LAB - 10
 
+## URL-based Access Control can be Circumvented
 
+- About
 
+  - This website has an unauthenticated admin panel at `/admin`, but a front-end system has been configured to block external access to that path. 
+  - However, the back-end application is built on a framework that supports the **X-Original-URL** header.
+  - To solve the lab, access the **admin panel** and **delete** the **user** `carlos`
 
+**(a)** Open the Lab Experiment 
 
+  - Page
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5c669a55-54db-4d7a-bca0-a24fe553e7b4)
 
+- Open **Admin Panel**
 
+-While Accessing `/admin` : **Access Denied**
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bb68cbc4-f7e1-4b04-bc90-c7bd4029bf8a)
 
+- Using Burp Suite
 
+  - Send to Repeater
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/316f567e-dd79-45a9-8ffc-3ea1128cd2f6)
 
+- Change the URL in the request line to `/` and **add** the HTTP header `X-Original-URL: /invalid`
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/963cb5cb-4164-418a-b588-758fb3f830df)
 
+- Response : `NOT FOUND`
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3e3a6c7c-2fae-4207-9440-2cfa7303d84c)
 
+- Change the value of the **X-Original-URL** header to `/admin` 
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/dea514cd-6997-49d4-80ad-7a28d4356518)
 
+> Can now Access the Admin Page
 
+- To delete carlos
 
+  - add : `?username=carlos` to the real query string
+  - change the **X-Original-URL** path to `/admin/delete`
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1a52d206-fed3-4822-a20f-b7e0d8ef995c)
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/23d2ad58-726d-4d14-9119-6003a6afc037)
 
+> SOLVED
 
 
+***
 
 
 
@@ -458,3 +512,48 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+****
