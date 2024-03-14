@@ -490,7 +490,82 @@
 
 ***
 
+# LAB - 11
 
+## Method-Based Access Control can be Circumvented
+
+- About
+
+  - This lab implements access controls based partly on the HTTP method of requests. 
+  - You can familiarize yourself with the admin panel by logging in using the credentials `administrator : admin`.
+  - To solve the lab, log in using the credentials `wiener : peter` and exploit the flawed access controls to promote yourself to become an administrator
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/07b078f6-560e-4d38-a2ed-33d668d9775a)
+
+- Log IN using Administrator Credentials
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/4ac7c25f-2124-450d-a48e-41f4a182b0a2)
+
+- Go to Admin Panel
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f9b2a2f3-dde4-48ac-b49b-e0404e53f2bc)
+
+- Promote `carlos`, and send the **HTTP** request to **Burp Repeater**.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/de1aa89e-3a2f-4cdc-b620-7182d17de886)
+
+- Now, Open an INCOGNITO TAB and Log IN with Normal User Credential : `wiener : peter` 
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a5561bb2-c08b-44da-84f5-d0f8e92f0c63)
+
+- Burp Suite
+  
+  - Copy the Session Cookie
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/8efefdf6-e62c-4cd7-a074-808ec7ba94cc)
+
+- Replace the Session Cookie from the Administrator Session Cookie to the copied one from Normal User
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b62ca705-67cc-402f-95fd-42c428a476ca)
+
+> Unauthorized
+
+- Change the method from `POST` to `POSTX` and observe that the response changes to `missing parameter`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6851a346-b9c3-4ebc-a929-4e59d8f25e99)
+
+- Convert the request to use the `GET` method by **right-clicking** and selecting `Change request method`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f44a96d8-7e08-434e-9ef2-fabc156be650)
+
+- Change the username parameter to your username and resend the request
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/aec0e5bb-b8eb-4192-96e7-2faafa2248fe)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/de66fc2a-ba01-4e88-9609-44c0ac1c7f6e)
+
+> SOLVED
+
+
+***
+
+# LAB - 12
+
+## Multi-step process with no access control on one step
+
+- About
+
+  - This lab has an admin panel with a flawed multi-step process for changing a user's role. 
+  - You can familiarize yourself with the admin panel by logging in using the credentials `administrator : admin`
+  - To solve the lab, log in using the credentials `wiener : peter` and exploit the flawed access controls to promote yourself to become an administrator.
+
+**(a)** Open the Lab Experiment 
+
+  - Page
 
 
 
