@@ -597,8 +597,49 @@
 
 ***
  
+# LAB - 13
+
+## Referrer-Based Access Control
+
+- About
+
+  - This lab controls access to certain admin functionality based on the **Referrer header**. 
+  - You can familiarize yourself with the admin panel by logging in using the credentials `administrator : admin`.
+  - To solve the lab, log in using the credentials `wiener : peter` and exploit the flawed access controls to promote yourself to become an `administrator`
+
+**(a)** Open the Lab Experiment 
+
+  - Page
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/21cb6d5b-51f9-407e-8114-5ac04fd57978)
+
+- Go to My Account
+- Log IN with Administrator Credentials
+- Go to Admin Panel
+- Upgrade User Carlos and send the HTTP request to Burp Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/85350ca3-7b3f-4f96-8fb1-4f461169530b)
+
+- Open Incognito Tab and Log IN using Normal User Credentials
+- Send the HTTP Request to Burp Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b309fafc-2e32-4b95-a280-0d8521b4bbf0)
+
+- Browse : `/admin-roles?username=carlos&action=upgrade` 
+- Observe that the request is treated as `unauthorized` due to the absent **Referer** header.
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e0920312-9e48-4c4d-a606-b89a18174c86)
+
+- Copy the Normal User Session Cookie and use it in the Admin Session Cookie and change the name to `wiener`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/eb26ee38-3b6c-4d18-84f6-529e883fb839)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b6e9329c-1e91-48e7-9b91-4cbb2387b1a9)
+
+> SOLVED
 
 
+***
 
 
 
