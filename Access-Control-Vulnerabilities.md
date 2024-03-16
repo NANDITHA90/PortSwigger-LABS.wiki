@@ -555,19 +555,48 @@
 
 # LAB - 12
 
-## Multi-step process with no access control on one step
+## Multi-Step Process with No Access Control on One Step
 
 - About
 
-  - This lab has an admin panel with a flawed multi-step process for changing a user's role. 
-  - You can familiarize yourself with the admin panel by logging in using the credentials `administrator : admin`
+  - This lab has an admin panel with a flawed multi-step process for changing a **user's role**. 
+  - You can familiarize yourself with the **admin** panel by logging in using the credentials `administrator : admin`
   - To solve the lab, log in using the credentials `wiener : peter` and exploit the flawed access controls to promote yourself to become an administrator.
 
 **(a)** Open the Lab Experiment 
 
   - Page
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f15247da-2405-4ab9-b50e-89d971e2c38d)
 
+- Go to My Account
+- Log IN with Administrator Credentials
+- Go to Admin Panel
+
+- Upgrade `Carlos` and send the HTTP Request to Burp Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/693d8a17-b53c-4740-922f-145f67355542)
+
+- Now Open Incognito Tab 
+- Log IN with Normal User Credentials
+- Send the HTTP Request to Burp Repeater
+
+- Copy the Session Cookie
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/29c7de51-f292-486e-a86b-fe70b83050ce)
+
+- Copy the Session Cookie of the Normal User and paste it in the Admin User Session Cookie
+- Change the Name to `WIENER`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/9803bf2a-544b-4c7d-8c0d-79e1d44bf73e)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/fcd02e8d-b7a9-4e17-9bc4-fe2e8df4f01b)
+
+> SOLVED
+
+
+***
+ 
 
 
 
