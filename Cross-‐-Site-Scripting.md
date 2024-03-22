@@ -163,8 +163,11 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/669cd6cd-fb2f-4dfc-a8ed-f33617f1b17c)
 
-> SOLVED
+> ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3b36d2f5-aae5-4300-806b-e7fc3b27fff5)
 
+> ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/837ad7e3-4817-4a22-b3ab-71e58acd298d)
+
+> SOLVED
 
 ***
 
