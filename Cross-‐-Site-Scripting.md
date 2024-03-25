@@ -194,7 +194,9 @@
 
   - `<iframe src="https://YOUR-LAB-ID.web-security-academy.net/#" onload="this.src+='<img src=x onerror=print()>'"></iframe>`
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/2a1bf25d-9b7b-4b7c-9f65-aa17e4849fff)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/45afab91-87d5-4867-95c0-8b5ae3b75d36)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/236382b0-7eb7-44de-a045-339730fa7424)
 
 > STORE THE EXPLOIT
 
@@ -202,10 +204,72 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/232a7b87-6602-426b-8c3f-d8dc4796bd14)
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d40d8e8e-caf0-4c74-96d7-4d0d4f779617)
 
+> We can Observe that the Print Function is being called.
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bef3f7d2-6cb5-43c0-a455-20071feb5c13)
 
+> SOLVED
 
+***
+
+# LAB - 7
+
+## Reflected XSS into attribute with angle brackets HTML-encoded
+
+- About
+
+  - This lab contains a reflected cross-site scripting vulnerability in the search blog functionality where angle brackets are HTML-encoded.
+  - To solve this lab, perform a cross-site scripting attack that injects an attribute and calls the alert function.
+
+**(a)** Search some Alpha Numeric String and use Burp
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/dd5eca8f-1fa0-4b5d-8866-c91bf2f579bf)
+
+> Send to Repeater
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ddc8fc5a-3563-4b00-b588-eaac98866f0e)
+
+- Replace the input with the following payload to escape the quoted attribute and inject an event handler:
+
+   - `"onmouseover="alert(1)`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/667ec7eb-053e-45f6-be79-2d3c6541e341)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/8bb3d0bc-7cc7-40f1-937e-a979ba1c916d)
+
+> SOLVED
+
+***
+
+# LAB - 17
+
+## Reflected XSS in canonical link tag
+
+- About
+
+  - This lab reflects user input in a canonical link tag and escapes angle brackets.
+  - To solve the lab, perform a cross-site scripting attack on the home page that injects an attribute that calls the alert function.
+  - To assist with your exploit, you can assume that the simulated user will press the following key combinations:
+      - ALT+SHIFT+X
+      - CTRL+ALT+X
+      - Alt+X
+  - Please note that the intended solution to this lab is only possible in Chrome.
+
+**(a)** Open Burp Chrome Browser
+
+  - Visit the following URL, replacing YOUR-LAB-ID with your lab ID
+
+    - `https://YOUR-LAB-ID.web-security-academy.net/?%27accesskey=%27x%27onclick=%27alert(1)`
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/9a4f0411-cd20-4c37-b591-5c1d4c2b0ca5)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/eeeebd6f-3dc7-472b-9994-5390ac1dd3bc)
+
+> SOLVED
+
+***
 
 
 
