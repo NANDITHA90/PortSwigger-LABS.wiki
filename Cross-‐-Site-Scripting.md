@@ -254,11 +254,115 @@
 
 **(a)** Lab Set up
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/51c3e99c-239c-488e-891b-5043c937bb38)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d4c21d9b-66fb-45a2-a120-496df7f37428)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5a4aa154-b315-4d43-a527-34731a712db7)
 
 
 
 ***
 
+
+# LAB - 9
+
+## Reflected XSS into a JavaScript string with angle brackets HTML encoded
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f22ebf59-8b7a-4d6c-a5c2-2dd4916037b2)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/8fc0e7da-a234-4ee0-872e-b99a0aff1c72)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/01df7e6c-1ccd-446e-a680-cb29ac85f71c)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c6f35e2f-0c55-44c1-83b0-c986eb77e7f8)
+
+
+***
+
+
+# LAB - 10
+
+## DOM XSS in document.write sink using source location.search inside a select element
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/58355422-355d-42d9-8787-e642070e909d)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/50a08f3d-0741-4af0-915d-07fd9599a469)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/2661b968-8f57-43cf-a634-b3affe37665e)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bdf3e210-32d8-4f8d-9312-372d75f966be)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b30bd121-59d2-432c-a923-087ccea21255)
+
+***
+
+# LAB - 11
+
+## DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5327a0b3-881d-479f-9284-e752daef7ff8)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/31151db2-e5ee-478d-928b-8f3bf2bf9c27)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c5c982a4-d5a5-4305-be0d-dab3de9d6379)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/4231ea14-0910-4077-a22a-21784c684abd)
+
+
+***
+
+# LAB - 12
+
+## Reflected DOM XSS
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/58a27930-1bcb-4c0a-9bcc-ed1a0c78d68b)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/76da6f8e-a259-4d01-9cde-501abcde124f)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/8170d019-c780-431f-91bf-6a5c3589c2f1)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/4be5cd6c-d9a5-4036-9438-8bac02d896a8)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/683c1fb7-3453-42c1-8042-21adea41d508)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/360cefcd-5e23-44b3-a11d-79b6450b376c)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/4897437c-5e37-42d6-9ecd-3aa69b716f25)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/91449e8d-2910-4303-985f-c274b21fe8df)
+
+
+***
+
+# LAB - 13
+
+## Stored DOM XSS
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/162d102f-b7a0-405b-8043-4baf662b1eb2)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/31f6e216-9a6e-4723-ab1e-f40acc427667)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/67c215f5-86a4-4096-943f-9473c8f03a0b)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/88ef949e-92f9-4aca-87d2-bc0be81456c6)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a398723c-e57b-4cc8-951f-7b69db1dc44a)
+
+***
+
+# LAB - 14
+
+## Reflected XSS into HTML context with most tags and attributes blocked
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/be0f0875-8bf8-445b-bffb-fa86421218f1)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f10bd146-8caa-42fb-93ce-e28c4ba658d2)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/07409317-8b43-4b39-8b08-ec3762b2e6ce)
+
+
+***
 
 # LAB - 17
 
