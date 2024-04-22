@@ -175,12 +175,27 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6c6eb544-14f4-407d-9aa6-9dd36c70277b)
 
+***
+
+# LAB - 9
+
+## SameSite Strict bypass via sibling domain
 
 
+***
+
+# LAB - 11
+
+## CSRF where Referer validation depends on header being present
+
+***
+
+# LAB - 12
+
+## CSRF with broken Referer validation
 
 
-
-
+***
 
 
 
