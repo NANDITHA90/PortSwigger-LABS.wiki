@@ -175,11 +175,41 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6c6eb544-14f4-407d-9aa6-9dd36c70277b)
 
+![Screenshot 2024-04-22 221823](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/fc7e3e9e-1a08-42c6-95b4-51986f0ff0c5)
+
+![Screenshot 2024-04-23 144322](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a3b7a3ff-a60e-46e9-af93-4743946b56ec)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1bde6001-fa1e-4be4-bebd-70237b2b7e24)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5cf44e04-8197-466b-9c92-cebaa4812cd2)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/27c37f36-5191-4890-8c0c-da8434d345c0)
+
+
 ***
 
 # LAB - 9
 
 ## SameSite Strict bypass via sibling domain
+
+![Screenshot 2024-04-22 222304](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/99a37c43-8c24-4d53-83be-32e2f12d3bac)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6b96475d-0a1c-4c61-982a-86f84fd99188)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c768262b-3b23-42e3-b25e-3de35f3d4bfd)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/10ce776c-714e-4118-b4a1-edbe89b62ae4)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d7d6d5c2-b4b1-4ea4-be2b-c970a4310008)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/061a0922-2196-403f-a2a4-46f3528192af)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/5ed6d90a-2fdf-41c1-8fdd-9d64e138aeb5)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/714549a7-5cf4-4232-a134-0ee98d5a85c0)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f85736a5-d31c-4312-ab2f-71f30cc1172a)
+
 
 
 ***
@@ -188,11 +218,42 @@
 
 ## CSRF where Referer validation depends on header being present
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0bfd4ade-8a12-4932-93f8-6938bdea75cd)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e4b8b7e0-09f2-4b6c-9fa1-aaebbf52ce5f)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c363bd26-177c-4798-8802-d348f81ae5a8)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c9f80001-d6f1-4191-955d-295e04591025)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/606788bb-6a44-4b2a-a998-872b3fef7a84)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/2444d32e-0fd0-4e2a-9f7a-873364b08edd)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b0b78a3b-fc0f-4b9a-b4b1-4ab2b0d9a294)
+
+
 ***
 
 # LAB - 12
 
 ## CSRF with broken Referer validation
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/a5d34922-bd48-48d5-a4dd-7b31368c1fc2)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e6f1d9f2-b183-48fc-9079-9174898536a0)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0c9b218c-4a8d-47f6-9efd-a1f5e9f85e8f)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/96a4ba3a-f653-4ec6-b9e9-6bbb61364e03)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/4d59671f-6ba7-459b-a8ec-018b783212eb)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/149a0bb3-dd47-4447-97ae-ed7bd7033183)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6cd04d94-98c8-4fce-af84-c3f0d9647e78)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3e0daaba-d18b-4eb9-8fb9-11e4856c7d1c)
 
 
 ***
