@@ -103,13 +103,28 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b3e41b6d-d7eb-4765-8c38-acf6de8a8755)
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/42e89fd6-7d11-4244-a187-917b8ea70d86)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/1e4cda75-7174-4a2b-85ad-21ae4886f335)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b27a1810-8ec3-47de-84bb-9f102c945cd2)
+
 
 ***
 
+# LAB - 6
 
+## SSRF with whitelist-based input filter
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/8ef7cfae-093d-4c75-b49c-25a18f351f93)
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/43a7f923-f85d-48e3-ab72-16c6a9794bf4)
 
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/cf2b8bab-355a-4b91-bc08-7322c6a73d4e)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/9ead7b51-cf71-4681-8585-ccf598025861)
+
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bdaf9729-5e1c-488d-93e8-e2c0f9fee6cb)
 
 
 
