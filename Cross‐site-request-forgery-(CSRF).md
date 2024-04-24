@@ -2,17 +2,16 @@
 
 ## CSRF vulnerability with no defenses
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0aaac099-15f3-47b8-bbdb-abaff80e0c84)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/bf4509d7-31a2-49ed-adf0-8af1d145be58)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/e6e5db55-8415-46f4-ba83-f8f671c48b86)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/532b37f5-878e-4609-aa9e-9568d0e9895a)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6376abdb-feb7-4db7-a17f-5cea4647e0de)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/cf323985-6524-4bf7-b54a-c59a7e1509eb)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/7d2565fd-9ec2-40b1-8ed5-6c8da6fe48c0)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/f5b798de-8366-4177-9547-c355c9d684eb)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/655dfc97-e11b-4baf-8510-09bdb2911c05)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/60281171-e115-4331-af82-d5f737148baa)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d6c886d2-2a85-4821-9754-4151f1c612df)
 
 
 ***
