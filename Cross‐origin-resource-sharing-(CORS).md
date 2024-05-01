@@ -2,7 +2,7 @@
 
 ## CORS vulnerability with basic origin reflection
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/261b41a1-fd22-4295-899d-8af8706bb1dd)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/c60afe11-a5b3-4d34-b089-c072a4ffe99b)
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/20b6e883-3e85-4901-90f9-e73f9d771065)
 
@@ -12,7 +12,6 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/0f5582c1-d94b-4f52-93c9-92c4e55799c2)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ccedab49-8674-4163-847f-df6aa03f4f52)
 
 
 ***
@@ -21,7 +20,7 @@
 
 ## CORS vulnerability with trusted null origin
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/b871aa89-3b35-440b-ad08-4b5abbce970c)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/3746549c-fd14-44f1-95ac-2506c51098ca)
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/6f67484d-cda7-4dfb-ba58-ae31f8624e13)
 
@@ -31,7 +30,6 @@
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/072a8fa8-6216-4a51-9b73-efd8d3461552)
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/ba2bb97c-411e-47a2-9985-e0353791c134)
 
 
 ***
@@ -40,7 +38,7 @@
 
 ## CORS vulnerability with trusted insecure protocols
 
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/aa85b535-75f7-4bcb-ac9a-375caf37c151)
+![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/d24a9ba9-6276-48a0-a81a-f747750644ac)
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/7105aca0-8a14-416f-b281-4bd96f589d6c)
 
@@ -51,8 +49,6 @@
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/dd193d75-1553-4d63-9652-3994fc419112)
 
 ![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/2d114d19-be01-42f2-89d1-235875a10111)
-
-![image](https://github.com/NANDITHA90/PortSwigger-LABS/assets/85455463/93a9fa1f-10c2-40ba-83d6-407f275b5770)
 
 
 ***
